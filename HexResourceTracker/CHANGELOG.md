@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.6.4
+
+### Changed
+- Compiled against Valheim `v1.0.32`
+
 ## v1.6.3
 
 ### Creatures
